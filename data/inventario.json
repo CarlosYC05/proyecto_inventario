@@ -1,0 +1,11 @@
+[
+    {
+        "codigo": "P001",
+        "nombre": "Jean Paul Gaultier Le Male Elixir",
+        "precio_compra": 129.9,
+        "precio_venta": 349.9,
+        "stock_actual": 1,
+        "stock_minimo": 5,
+        "categoria": "Lociones Hombre"
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "cliente": "Patrick Gonzales Lecca",
+        "usuario": "vendedor1",
+        "total": 6298.2,
+        "fecha": "2026-02-18 13:49:35.917977"
+    },
+    {
+        "id": 2,
+        "cliente": "cliente1",
+        "usuario": "cliente1",
+        "total": 1749.5,
+        "fecha": "2026-02-18 13:50:59.683984"
+    }
+]
